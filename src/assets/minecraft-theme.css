@@ -1,0 +1,79 @@
+/*
+ * Minecraft theme. Loaded after the template's CSS, and changes colors only.
+ * The palette itself is in theme/palette.cjs.
+ */
+
+/* Inventory-slot bevel. A shadow rather than a border, so nothing moves. */
+.card {
+  box-shadow: -2px -2px 0 #ffffff, 2px 2px 0 #373737;
+}
+.dark .card {
+  box-shadow: -2px -2px 0 #4a4a52, 2px 2px 0 #131316;
+}
+
+/* Grass (#3F7A26) is too light for text on stone and too dark on deepslate. */
+.text-primary-600,
+.hover\:text-primary-600:hover,
+.btn-outline-primary-600:not(:hover),
+.sidebar-menu li a:not(.active-page):hover,
+.sidebar-menu li a:not(.active-page):hover span {
+  color: theme('colors.primary.800');
+}
+.dark .text-primary-600,
+.dark .hover\:text-primary-600:hover,
+.dark .btn-outline-primary-600:not(:hover),
+.dark .sidebar-menu li a:not(.active-page):hover,
+.dark .sidebar-menu li a:not(.active-page):hover span {
+  color: theme('colors.primary.400');
+}
+
+/* Form fields: quartz, so they stand out from the panels. */
+.form-control,
+.form-select {
+  background-color: #f0f0f0;
+  border-color: theme('colors.neutral.400');
+  color: theme('colors.neutral.900');
+}
+.dark .form-control,
+.dark .form-select {
+  background-color: theme('colors.neutral.800');
+  color: #f0f0f0;
+}
+.form-control::placeholder {
+  color: theme('colors.neutral.500');
+}
+.dark .form-control::placeholder {
+  color: theme('colors.neutral.300');
+}
+.icon-field .icon {
+  color: theme('colors.neutral.500');
+}
+.dark .icon-field .icon {
+  color: theme('colors.neutral.300');
+}
+
+/* Navbar: dark oak in both modes. */
+.navbar-header,
+.dark .navbar-header {
+  background: #4a321b;
+  border-color: #2f1f10;
+}
+.navbar-header .sidebar-toggle .icon,
+.navbar-header .sidebar-mobile-toggle .icon {
+  color: #ffffff;
+}
+
+/* Focus: a diamond ring with a dark edge, visible on every surface. */
+:focus-visible,
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  outline: 3px solid #2bc5b4;
+  outline-offset: 0;
+  border-color: #1e1e1e;
+  box-shadow: 0 0 0 5px #1e1e1e;
+}
+
+.dark .sidebar-menu .sidebar-menu-group-title {
+  color: theme('colors.neutral.300');
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4A321B" />
+    <title>Crafting Planner</title>
+    <link rel="icon" type="image/svg+xml" href="/images/logo-icon.svg" />
+    <script>
+      // Set the theme before first paint so dark mode doesn't flash light.
+      try {
+        var saved = localStorage.getItem('color-theme')
+        if (saved === 'dark' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-neutral-100 dark:bg-neutral-800 dark:text-white relative z-[1]">
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
