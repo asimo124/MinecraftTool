@@ -6,6 +6,15 @@ const api = axios.create({
   timeout: 15000,
 })
 
+// A wrong API address often answers 200 with a web page (the app's own index.html).
+// Treat that as a failed request instead of passing undefined data to the app.
+api.interceptors.response.use((response) => {
+  if (response.data === null || typeof response.data !== 'object' || !('data' in response.data)) {
+    throw new Error(`Expected JSON from ${response.config.baseURL}${response.config.url}. Check VITE_API_URL.`)
+  }
+  return response
+})
+
 export async function fetchMeta() {
   return (await api.get('/meta')).data.data
 }
