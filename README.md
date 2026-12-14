@@ -11,6 +11,12 @@ Start the Laravel containers (API on http://localhost:8080), then:
     npm run dev      # http://localhost:5173 (the API's CORS settings allow this port)
     npm test
 
+## Login
+
+Every page needs a login, and so does the API (`auth:sanctum`). Accounts are the `users` in
+`recipes_laravel`, the same ones MyBudgetLP uses. Sessions last as long as the API allows
+(`sanctum.expiration`). Inventories stay in the browser and aren't tied to an account.
+
 ## Deploy
 
 1. Copy `.env.example` to `.env.production` and set `VITE_API_URL`.
