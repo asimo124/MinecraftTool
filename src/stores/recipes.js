@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 import { reactive } from 'vue'
 import { useScoredRecipes } from '@/composables/useScoredRecipes'
 
-/** The "What can I build?" list. Kept in a store so its filters and rows survive navigation. */
+/** The "Build this Item" list. Kept in a store so its filters and rows survive navigation. */
 export const useRecipesStore = defineStore('recipes', () => {
   const filters = reactive({ q: '', types: [], minPercent: 0, onlyBuildable: false })
 

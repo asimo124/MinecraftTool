@@ -11,7 +11,7 @@ defineProps({ title: { type: String, required: true }, isHome: Boolean })
       <li class="font-medium">
         <RouterLink to="/" class="flex items-center gap-2 text-neutral-600 hover:text-primary-600 dark:text-white dark:hover:text-primary-600">
           <iconify-icon icon="solar:home-smile-angle-outline" class="icon text-lg"></iconify-icon>
-          What can I build?
+          Build this Item
         </RouterLink>
       </li>
       <li class="text-neutral-600 dark:text-white">-</li>

@@ -17,7 +17,7 @@ onBeforeUnmount(() => (recipes.isActive = false))
 </script>
 
 <template>
-  <PageHeader title="What can I build?" is-home />
+  <PageHeader title="Build this Item" is-home />
 
   <div v-if="inventory.isEmpty" class="card border-0 overflow-hidden mb-6">
     <EmptyState

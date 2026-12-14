@@ -8,7 +8,7 @@ const router = createRouter({
   routes: [
     // Every page except guest ones needs a login.
     { path: '/login', name: 'login', component: () => import('@/views/LoginView.vue'), meta: { title: 'Sign in', guest: true } },
-    { path: '/', name: 'buildable', component: BuildableView, meta: { title: 'What can I build?' } },
+    { path: '/', name: 'buildable', component: BuildableView, meta: { title: 'Build this Item' } },
     { path: '/inventory', name: 'inventory', component: () => import('@/views/InventoryView.vue'), meta: { title: 'My inventory' } },
     { path: '/uses/:item?', name: 'uses', component: () => import('@/views/UsesView.vue'), meta: { title: 'What uses this?' } },
     { path: '/item/:item', name: 'item', component: () => import('@/views/ItemView.vue'), meta: { title: 'Item' } },

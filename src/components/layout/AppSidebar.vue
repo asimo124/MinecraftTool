@@ -8,7 +8,7 @@ defineEmits(['close'])
 
 const route = useRoute()
 const links = [
-  { name: 'buildable', label: 'What can I build?', icon: 'solar:home-smile-angle-outline' },
+  { name: 'buildable', label: 'Build this Item', icon: 'solar:home-smile-angle-outline' },
   { name: 'inventory', label: 'My inventory', icon: 'solar:bag-2-outline' },
   { name: 'uses', label: 'What uses this?', icon: 'iconoir:search' },
 ]
